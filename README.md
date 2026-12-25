@@ -23,6 +23,15 @@ dynamic sticky header, and dark UI built with SwiftUI.
 - MVVM
 - Mock Data
 
+## Getting Started
+
+1. Clone the repository.
+2. Open `GameShelf.xcodeproj` in Xcode.
+3. Select an iPhone simulator running iOS 26.0 or later.
+4. Press `Cmd + R` to build and run the app.
+
+The app uses mock data and requires no API keys.
+
 ## Design
 
 Designed in Figma before development.  
